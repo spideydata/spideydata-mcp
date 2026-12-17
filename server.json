@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.spideydata/spideydata-mcp",
+  "title": "SpideyData MCP Server",
+  "description": "Hosted SpideyData MCP server: 111 web, SERP, SEO, social and maps API capabilities via two tools.",
+  "repository": {
+    "url": "https://github.com/spideydata/spideydata-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://kieapi.com/api-docs/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kieapi.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "SpideyData Team API key, sent as: Bearer <YOUR_API_KEY>",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer <YOUR_API_KEY>"
+        }
+      ]
+    }
+  ]
+}
