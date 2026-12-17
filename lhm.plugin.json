@@ -1,0 +1,43 @@
+{
+  "author": "SpideyData",
+  "authorUrl": "https://github.com/spideydata",
+  "cloudEndpoint": "https://kieapi.com/mcp",
+  "description": "Remote MCP server exposing 111 public web data, SERP, e-commerce, and social scraping APIs via find_capabilities and call_capability.",
+  "homepage": "https://kieapi.com/api-docs/mcp",
+  "identifier": "spideydata-spideydata-mcp",
+  "name": "SpideyData MCP Server",
+  "prompts": [],
+  "resources": [],
+  "tags": ["mcp", "web-scraping", "serp", "seo", "social-media", "google-maps", "api"],
+  "tools": [
+    {
+      "name": "find_capabilities",
+      "description": "Discover data operations. Supply a platform, English action keywords and/or a URL, or an exact capability_id.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": { "type": "string", "default": "" },
+          "platform": { "type": "string", "default": "" },
+          "url": { "type": "string", "default": "" },
+          "capability_id": { "type": "string", "default": "" }
+        }
+      }
+    },
+    {
+      "name": "call_capability",
+      "description": "Execute one discovered operation. Supply documented path/query/body fields and the API idempotency key when applicable.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "capability_id": { "type": "string" },
+          "path": { "anyOf": [{ "type": "object", "additionalProperties": { "type": "string" } }, { "type": "null" }], "default": null },
+          "query": { "anyOf": [{ "type": "object" }, { "type": "null" }], "default": null },
+          "body": { "anyOf": [{ "type": "object" }, { "type": "null" }], "default": null },
+          "idempotency_key": { "anyOf": [{ "type": "string" }, { "type": "null" }], "default": null }
+        },
+        "required": ["capability_id"]
+      }
+    }
+  ],
+  "version": "1.0.0"
+}
