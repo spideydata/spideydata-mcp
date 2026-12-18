@@ -215,6 +215,17 @@ npx skills add spideydata/spideydata-skills
 
 [`server.json`](server.json) describes this remote server for the [Official MCP Registry](https://registry.modelcontextprotocol.io/) under the name `io.github.spideydata/spideydata-mcp`.
 
+## Free Online Tools
+
+SpideyData also offers [free online tools](https://kieapi.com/tools) that run in the browser, with no installation required:
+
+- [LLMs.txt Generator](https://kieapi.com/tools/llms-txt-generator) - build, preview and validate an llms.txt file
+- [Free SERP Checker](https://kieapi.com/tools/free-serp-checker) - see the top 10 Google organic results for a keyword, no login
+- [Schema Markup Validator](https://kieapi.com/tools/schema-markup-validator) - check JSON-LD or HTML for structured data errors and fixes
+- [CSV to JSON Converter](https://kieapi.com/tools/csv-to-json) - convert CSV or TSV to JSON while preserving IDs as text
+- [Reddit Scraper](https://kieapi.com/tools/reddit-scraper) - list subreddit posts, export comments to CSV, or search Reddit
+- [YouTube Transcript](https://kieapi.com/tools/youtube-transcript) - get a public video's transcript and download it as TXT, SRT or VTT
+
 ## License
 
 [MIT](LICENSE) © 2026 SpideyData
