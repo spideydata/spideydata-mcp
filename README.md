@@ -1,5 +1,7 @@
 # SpideyData MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spideydata-spideydata-mcp-2d4ae343/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spideydata-spideydata-mcp-2d4ae343)
+
 **Give your AI agent live web, search, SEO, social and maps data through one hosted MCP endpoint.**
 
 The [SpideyData](https://kieapi.com) MCP server is a hosted **Streamable HTTP** server at `https://kieapi.com/mcp`. It exposes just two tools, `find_capabilities` and `call_capability`, which together unlock **111 public API capabilities** across web fetching and crawling, browser rendering, SERP and keyword research, SEO and traffic intelligence, social media (Reddit, YouTube and more) and Google Maps. There is nothing to install or host: point any MCP client that supports Streamable HTTP and custom headers at the endpoint and authenticate with a SpideyData Team API key.
